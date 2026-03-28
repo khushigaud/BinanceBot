@@ -1,0 +1,17 @@
+# MARKET BUY ✅
+python -m bot.cli --symbol BTCUSDT --side BUY --type MARKET --quantity 0.002
+
+# MARKET SELL ✅
+python -m bot.cli --symbol BTCUSDT --side SELL --type MARKET --quantity 0.002
+
+# LIMIT BUY ✅
+python -m bot.cli --symbol BTCUSDT --side BUY --type LIMIT --quantity 0.002 --price 69000
+
+# LIMIT SELL ✅
+python -m bot.cli --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.002 --price 69500
+
+# STOP_LIMIT SELL ✅
+python -m bot.cli --symbol BTCUSDT --side SELL --type STOP_LIMIT --quantity 0.002 --price 68000 --stop-price 68500
+
+# Interactive mode ✅
+python -m bot.cli --interactive
