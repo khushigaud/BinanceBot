@@ -22,7 +22,7 @@ trading_bot/
 │
 ├── cli.py                   # Top-level entry point
 ├── requirements.txt
-├── .env                     # API credentials (never commit this!)
+├── .env                     # API credentials
 └── README.md
 ```
 
